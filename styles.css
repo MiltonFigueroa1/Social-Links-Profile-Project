@@ -1,0 +1,68 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+p, button {
+    font-family: "Inter", sans-serif;
+}
+button {
+    font-weight: 700;
+    font-size: 7px;
+    margin-top: 8px;
+    border: none;
+    background-color:hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    border-radius: 3px;
+    width: 150px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+
+body {
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100svh;
+}
+
+.social-links-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: hsl(0, 0%, 12%);
+    max-width: 270px;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.profile-picture{
+    width: 45px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.name {
+    color: hsl(0, 0%, 100%);
+    font-weight: 550;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.location {
+    color: hsl(75, 94%, 57%);
+    font-size: 7px;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.user-description {
+    color: hsl(0, 6%, 78%);
+    font-size: 7px;
+}
+
+.github-link {
+    margin-top: 12px;
+}
